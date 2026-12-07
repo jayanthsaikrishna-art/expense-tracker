@@ -1,0 +1,2 @@
+print("Expense Tracker started!")
+
